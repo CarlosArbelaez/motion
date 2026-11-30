@@ -151,358 +151,378 @@ Procurement, por la cobertura contractual y por Ariba.
 Y Value Creation, por el seguimiento y la calidad del dato.
 
 39
-00:02:00,553 --> 00:02:02,073
+00:02:00,553 --> 00:02:02,233
 El proceso es el mismo.
 
 40
-00:02:02,073 --> 00:02:05,833
+00:02:02,233 --> 00:02:05,993
 Lo que cambia es cómo se construye, y hay tres formas.
 
 41
-00:02:05,833 --> 00:02:07,353
+00:02:05,993 --> 00:02:07,433
 El escenario Completo:
 
 42
-00:02:07,353 --> 00:02:09,993
+00:02:07,433 --> 00:02:10,153
 una plataforma propia, con inteligencia artificial,
 
 43
-00:02:09,993 --> 00:02:12,953
+00:02:10,153 --> 00:02:13,033
 donde todo se consulta en una sola pantalla.
 
 44
-00:02:12,953 --> 00:02:15,913
+00:02:13,033 --> 00:02:16,113
 Lite A: sin plataforma propia, con herramientas
 
 45
-00:02:15,913 --> 00:02:20,233
+00:02:16,113 --> 00:02:20,593
 que la compañía ya tiene, y conectado a SAP Ariba por API.
 
 46
-00:02:20,233 --> 00:02:21,593
+00:02:20,593 --> 00:02:21,913
 Y Lite B:
 
 47
-00:02:21,593 --> 00:02:24,313
+00:02:21,913 --> 00:02:24,713
 las mismas herramientas, pero sin esa conexión.
 
 48
-00:02:24,313 --> 00:02:26,633
-Los datos de Ariba se leen desde BrewDat,
+00:02:24,713 --> 00:02:25,793
+Un punto clave:
 
 49
-00:02:26,633 --> 00:02:29,273
-y Procurement escribe en Ariba a mano.
+00:02:25,793 --> 00:02:28,993
+nuestra solución solo lee Ariba, desde BrewDat,
 
 50
-00:02:29,273 --> 00:02:34,393
-Lite A solo es posible si SAP Ariba tiene una API que lea y escriba.
+00:02:28,993 --> 00:02:31,993
+y Procurement sigue registrando en Ariba, como hoy.
 
 51
-00:02:34,393 --> 00:02:36,733
-Si no, queda Lite B.
+00:02:31,993 --> 00:02:35,873
+Solo escribiríamos en Ariba si existe una API y lo permite.
 
 52
-00:02:37,120 --> 00:02:40,520
-En el Completo, todo vive en una sola plataforma.
+00:02:35,873 --> 00:02:39,553
+En ese caso, escribirían Lite A y también el Completo.
 
 53
-00:02:40,520 --> 00:02:42,840
-El registro de servicios y contratos.
+00:02:39,553 --> 00:02:42,273
+Por eso, Lite A solo es posible si SAP
 
 54
-00:02:42,840 --> 00:02:45,360
-El dashboard, con descarga del reporte.
+00:02:42,273 --> 00:02:45,313
+Ariba tiene una API que lea y escriba.
 
 55
-00:02:45,360 --> 00:02:47,240
-Las alertas de cada persona.
+00:02:45,313 --> 00:02:47,613
+Si no, queda Lite B.
 
 56
-00:02:47,240 --> 00:02:48,920
-Y el histórico de aprobaciones:
+00:02:47,987 --> 00:02:51,387
+En el Completo, todo vive en una sola plataforma.
 
 57
-00:02:48,920 --> 00:02:51,520
-quién aprobó qué, cuándo y por qué.
+00:02:51,387 --> 00:02:53,707
+El registro de servicios y contratos.
 
 58
-00:02:51,520 --> 00:02:54,000
-Además, la inteligencia artificial lee cada
+00:02:53,707 --> 00:02:56,227
+El dashboard, con descarga del reporte.
 
 59
-00:02:54,000 --> 00:02:56,960
-contrato y propone sus datos, con su cita.
+00:02:56,227 --> 00:02:58,107
+Las alertas de cada persona.
 
 60
-00:02:56,960 --> 00:02:59,220
-Una persona valida todo.
+00:02:58,107 --> 00:02:59,787
+Y el histórico de aprobaciones:
 
 61
-00:02:59,587 --> 00:03:02,347
-En el Lite no se construye una plataforma:
+00:02:59,787 --> 00:03:02,387
+quién aprobó qué, cuándo y por qué.
 
 62
-00:03:02,347 --> 00:03:05,347
-se conectan herramientas que la compañía ya usa.
+00:03:02,387 --> 00:03:04,867
+Además, la inteligencia artificial lee cada
 
 63
-00:03:05,347 --> 00:03:08,547
-Una aplicación en Power Apps, que se abre desde Teams.
+00:03:04,867 --> 00:03:07,827
+contrato y propone sus datos, con su cita.
 
 64
-00:03:08,547 --> 00:03:11,507
-Power Automate, para las reglas y los avisos.
+00:03:07,827 --> 00:03:10,087
+Una persona valida todo.
 
 65
-00:03:11,507 --> 00:03:14,707
-Las alertas llegan como tarjeta en Teams y por correo.
+00:03:10,453 --> 00:03:13,213
+En el Lite no se construye una plataforma:
 
 66
-00:03:14,707 --> 00:03:18,227
-El dashboard es el reporte de Power BI que ya existe.
+00:03:13,213 --> 00:03:16,213
+se conectan herramientas que la compañía ya usa.
 
 67
-00:03:18,227 --> 00:03:21,827
-Y las consultas se hacen con Genie o Insights Copilot.
+00:03:16,213 --> 00:03:19,413
+Una aplicación en Power Apps, que se abre desde Teams.
 
 68
-00:03:21,827 --> 00:03:24,787
-No hay inteligencia artificial que lea los contratos:
+00:03:19,413 --> 00:03:22,373
+Power Automate, para las reglas y los avisos.
 
 69
-00:03:24,787 --> 00:03:29,447
-una persona captura los datos de cada contrato, y otra los valida.
+00:03:22,373 --> 00:03:25,573
+Las alertas llegan como tarjeta en Teams y por correo.
 
 70
-00:03:29,820 --> 00:03:32,460
-Los tres resuelven los mismos dolores.
+00:03:25,573 --> 00:03:29,093
+El dashboard es el reporte de Power BI que ya existe.
 
 71
-00:03:32,460 --> 00:03:36,060
-Cambian el tiempo, el costo y el trabajo manual que queda.
+00:03:29,093 --> 00:03:32,693
+Y las consultas se hacen con Genie o Insights Copilot.
 
 72
-00:03:36,060 --> 00:03:38,300
-El Completo tarda y cuesta más.
+00:03:32,693 --> 00:03:35,653
+No hay inteligencia artificial que lea los contratos:
 
 73
-00:03:38,300 --> 00:03:40,460
-A cambio, deja todo en un solo lugar
+00:03:35,653 --> 00:03:40,313
+una persona captura los datos de cada contrato, y otra los valida.
 
 74
-00:03:40,460 --> 00:03:42,700
-y quita la lectura manual de contratos.
+00:03:40,687 --> 00:03:43,327
+Los tres resuelven los mismos dolores.
 
 75
-00:03:42,700 --> 00:03:45,180
-El Lite sale antes y cuesta menos.
+00:03:43,327 --> 00:03:46,927
+Cambian el tiempo, el costo y el trabajo manual que queda.
 
 76
-00:03:45,180 --> 00:03:47,340
-A cambio, reparte la información entre varias
+00:03:46,927 --> 00:03:49,167
+El Completo tarda y cuesta más.
 
 77
-00:03:47,340 --> 00:03:49,820
-herramientas y deja más trabajo manual.
+00:03:49,167 --> 00:03:51,327
+A cambio, deja todo en un solo lugar
 
 78
-00:03:49,820 --> 00:03:52,660
-En pasos automáticos, los tres quedan cerca:
+00:03:51,327 --> 00:03:53,567
+y quita la lectura manual de contratos.
 
 79
-00:03:52,660 --> 00:03:55,100
-entre el sesenta y el sesenta y cinco por ciento,
+00:03:53,567 --> 00:03:56,047
+El Lite sale antes y cuesta menos.
 
 80
-00:03:55,100 --> 00:03:57,440
-frente al doce por ciento de hoy.
+00:03:56,047 --> 00:03:58,207
+A cambio, reparte la información entre varias
 
 81
-00:03:57,820 --> 00:04:02,220
-El alcance inicial, el producto mínimo viable, es igual en los tres.
+00:03:58,207 --> 00:04:00,687
+herramientas y deja más trabajo manual.
 
 82
-00:04:02,220 --> 00:04:05,020
-Un solo registro, y adiós a los dos Excel.
+00:04:00,687 --> 00:04:03,527
+En pasos automáticos, los tres quedan cerca:
 
 83
-00:04:05,020 --> 00:04:06,140
-El dashboard.
+00:04:03,527 --> 00:04:05,967
+entre el sesenta y el sesenta y cinco por ciento,
 
 84
-00:04:06,140 --> 00:04:08,140
-Una alerta que exige respuesta.
+00:04:05,967 --> 00:04:08,307
+frente al doce por ciento de hoy.
 
 85
-00:04:08,140 --> 00:04:12,140
-Cada solicitud y cada renovación, aprobada por una persona.
+00:04:08,687 --> 00:04:13,087
+El alcance inicial, el producto mínimo viable, es igual en los tres.
 
 86
-00:04:12,140 --> 00:04:15,180
-Y el cruce diario con SAP Ariba y el PxQ.
+00:04:13,087 --> 00:04:15,887
+Un solo registro, y adiós a los dos Excel.
 
 87
-00:04:15,180 --> 00:04:17,100
-Después vienen más olas.
+00:04:15,887 --> 00:04:17,007
+El dashboard.
 
 88
-00:04:17,100 --> 00:04:20,220
-En los tres, el alta de solicitudes con la regla escrita.
+00:04:17,007 --> 00:04:19,007
+Una alerta que exige respuesta.
 
 89
-00:04:20,220 --> 00:04:22,860
-En el Completo, además, la inteligencia artificial
+00:04:19,007 --> 00:04:23,007
+Cada solicitud y cada renovación, aprobada por una persona.
 
 90
-00:04:22,860 --> 00:04:25,260
-que lee contratos y responde consultas.
+00:04:23,007 --> 00:04:26,047
+Y el cruce diario con SAP Ariba y el PxQ.
 
 91
-00:04:25,260 --> 00:04:27,260
-Y en el Lite, la consulta en lenguaje
+00:04:26,047 --> 00:04:27,967
+Después vienen más olas.
 
 92
-00:04:27,260 --> 00:04:29,920
-natural y la revisión de consolidación.
+00:04:27,967 --> 00:04:31,087
+En los tres, el alta de solicitudes con la regla escrita.
 
 93
-00:04:30,287 --> 00:04:32,687
-Cuánto tarda, y cuánto cuesta.
+00:04:31,087 --> 00:04:33,727
+En el Completo, además, la inteligencia artificial
 
 94
-00:04:32,687 --> 00:04:36,847
-Los tres arrancan el siete de diciembre, con dos personas dedicadas.
+00:04:33,727 --> 00:04:36,127
+que lee contratos y responde consultas.
 
 95
-00:04:36,847 --> 00:04:37,807
-El Completo:
+00:04:36,127 --> 00:04:38,127
+Y en el Lite, la consulta en lenguaje
 
 96
-00:04:37,807 --> 00:04:40,927
-producto mínimo viable en la semana dieciséis.
+00:04:38,127 --> 00:04:40,787
+natural y la revisión de consolidación.
 
 97
-00:04:40,927 --> 00:04:44,767
-Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio,
+00:04:41,153 --> 00:04:43,393
+Cuánto tarda, y cuánto cuesta.
 
 98
-00:04:44,767 --> 00:04:47,967
-por noventa y un mil trescientos ochenta y cinco dólares.
+00:04:43,393 --> 00:04:47,553
+Los tres arrancan el siete de diciembre, con dos personas dedicadas.
 
 99
-00:04:47,967 --> 00:04:51,567
-Lite A: producto mínimo viable en la semana trece.
+00:04:47,553 --> 00:04:48,713
+El Completo:
 
 100
-00:04:51,567 --> 00:04:55,087
-Todo el alcance, en veintidós semanas, hacia el siete de mayo,
+00:04:48,713 --> 00:04:51,473
+producto mínimo viable en la semana dieciséis.
 
 101
-00:04:55,087 --> 00:04:58,127
-por sesenta mil novecientos veintitrés dólares.
+00:04:51,473 --> 00:04:55,393
+Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio,
 
 102
-00:04:58,127 --> 00:05:01,647
-Lite B: producto mínimo viable en la semana doce.
+00:04:55,393 --> 00:04:58,673
+por noventa y un mil trescientos ochenta y cinco dólares.
 
 103
-00:05:01,647 --> 00:05:05,087
-Todo el alcance, en veinte semanas, hacia el veintitrés de abril,
+00:04:58,673 --> 00:05:02,113
+Lite A: producto mínimo viable en la semana trece.
 
 104
-00:05:05,087 --> 00:05:08,877
-por cincuenta y cinco mil trescientos ochenta y cinco dólares.
+00:05:02,113 --> 00:05:05,633
+Todo el alcance, en veintidós semanas, hacia el siete de mayo,
 
 105
-00:05:08,877 --> 00:05:11,677
-Estos costos son únicamente de nuestro trabajo:
+00:05:05,633 --> 00:05:08,593
+por sesenta mil novecientos veintitrés dólares.
 
 106
-00:05:11,677 --> 00:05:14,897
-no contemplan los costos de consultas en BrewDat.
+00:05:08,593 --> 00:05:12,113
+Lite B: producto mínimo viable en la semana doce.
 
 107
-00:05:15,287 --> 00:05:18,407
-Con cualquiera de los tres, estas son las metas.
+00:05:12,113 --> 00:05:15,553
+Todo el alcance, en veinte semanas, hacia el veintitrés de abril,
 
 108
-00:05:18,407 --> 00:05:21,207
-De tres capturas del mismo dato, a una.
+00:05:15,553 --> 00:05:19,153
+por cincuenta y cinco mil trescientos ochenta y cinco dólares.
 
 109
-00:05:21,207 --> 00:05:24,167
-De veintiséis correos, a una sola alerta.
+00:05:19,153 --> 00:05:21,993
+Estos costos son únicamente de nuestro trabajo:
 
 110
-00:05:24,167 --> 00:05:28,327
-De dos personas imprescindibles para mantener la base, a ninguna.
+00:05:21,993 --> 00:05:25,313
+no incluyen costos de infraestructura, como las consultas en BrewDat,
 
 111
-00:05:28,327 --> 00:05:31,687
-Todos los contratos vigentes con su PDF en Ariba.
+00:05:25,313 --> 00:05:28,693
+la API de Ariba, la nube o las licencias.
 
 112
-00:05:31,687 --> 00:05:34,327
-Ningún contrato vencido sin decisión.
+00:05:29,053 --> 00:05:32,173
+Con cualquiera de los tres, estas son las metas.
 
 113
-00:05:34,327 --> 00:05:38,407
-Y un solo histórico con todas las aprobaciones y decisiones.
+00:05:32,173 --> 00:05:34,973
+De tres capturas del mismo dato, a una.
 
 114
-00:05:38,407 --> 00:05:41,687
-Los ahorros en horas y en dinero se medirán desde el arranque,
+00:05:34,973 --> 00:05:37,933
+De veintiséis correos, a una sola alerta.
 
 115
-00:05:41,687 --> 00:05:44,667
-porque hoy no existe una línea base.
+00:05:37,933 --> 00:05:42,093
+De dos personas imprescindibles para mantener la base, a ninguna.
 
 116
-00:05:45,053 --> 00:05:46,853
-Para arrancar el siete de diciembre,
+00:05:42,093 --> 00:05:45,453
+Todos los contratos vigentes con su PDF en Ariba.
 
 117
-00:05:46,853 --> 00:05:49,373
-necesitamos dos decisiones de negocio.
+00:05:45,453 --> 00:05:48,093
+Ningún contrato vencido sin decisión.
 
 118
-00:05:49,373 --> 00:05:52,813
-Primera: su visto bueno al proceso y a las estimaciones.
+00:05:48,093 --> 00:05:52,173
+Y un solo histórico con todas las aprobaciones y decisiones.
 
 119
-00:05:52,813 --> 00:05:54,893
-Segunda: elegir el escenario.
+00:05:52,173 --> 00:05:55,453
+Los ahorros en horas y en dinero se medirán desde el arranque,
 
 120
-00:05:54,893 --> 00:05:56,333
-Completo, o Lite.
+00:05:55,453 --> 00:05:58,433
+porque hoy no existe una línea base.
 
 121
-00:05:56,333 --> 00:05:58,893
-Y para sostenerlas, tres definiciones.
+00:05:58,820 --> 00:06:00,620
+Para arrancar el siete de diciembre,
 
 122
-00:05:58,893 --> 00:06:03,453
-Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos.
+00:06:00,620 --> 00:06:03,140
+necesitamos dos decisiones de negocio.
 
 123
-00:06:03,453 --> 00:06:04,893
-Los datos en BrewDat:
+00:06:03,140 --> 00:06:06,580
+Primera: su visto bueno al proceso y a las estimaciones.
 
 124
-00:06:04,893 --> 00:06:08,520
-las tablas de Ariba, el PxQ y los contratos originales.
+00:06:06,580 --> 00:06:08,660
+Segunda: elegir el escenario.
 
 125
-00:06:08,520 --> 00:06:10,493
-Y las reglas de negocio pendientes.
+00:06:08,660 --> 00:06:10,100
+Completo, o Lite.
 
 126
-00:06:10,493 --> 00:06:12,293
-Ustedes eligen el escenario.
+00:06:10,100 --> 00:06:12,660
+Y para sostenerlas, tres definiciones.
 
 127
-00:06:12,293 --> 00:06:15,553
+00:06:12,660 --> 00:06:17,220
+Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos.
+
+128
+00:06:17,220 --> 00:06:18,660
+Los datos en BrewDat:
+
+129
+00:06:18,660 --> 00:06:22,287
+las tablas de Ariba, el PxQ y los contratos originales.
+
+130
+00:06:22,287 --> 00:06:24,260
+Y las reglas de negocio pendientes.
+
+131
+00:06:24,260 --> 00:06:26,060
+Ustedes eligen el escenario.
+
+132
+00:06:26,060 --> 00:06:29,320
 Nosotros arrancamos el siete de diciembre.
 

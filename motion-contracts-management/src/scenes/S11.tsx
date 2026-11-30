@@ -12,8 +12,8 @@ const ROWS: { at: number; label: string; cells: [string, string, string]; flag?:
   { at: 0.9, label: "Dónde trabaja la gente", cells: ["Una plataforma web propia", "App en Teams, correo y Power BI", "App en Teams, correo y Power BI"] },
   { at: 1.3, label: "Lectura del contrato", cells: ["La IA propone; una persona valida", "Una persona captura; otra valida", "Una persona captura; otra valida"] },
   { at: 1.7, label: "Consulta de cláusulas", cells: ["Asistente con cita al contrato", "Genie o Insights Copilot, sobre la ficha", "Genie o Insights Copilot, sobre la ficha"] },
-  { at: cue(ID, "Cambian el tiempo"), label: "Leer y escribir en SAP Ariba", cells: ["Lee de BrewDat; escribe a mano", "Lee y escribe por API", "Lee de BrewDat; escribe a mano"], flag: true },
-  { at: cue(ID, "el trabajo manual"), label: "Trabajo manual que queda", cells: ["Validar lo que propone la IA; escribir en Ariba", "Capturar y validar cada ficha", "Lo de Lite A, más escribir en Ariba"] },
+  { at: cue(ID, "Cambian el tiempo"), label: "Relación con SAP Ariba", cells: ["Solo lectura; escribe solo si hay API", "Lectura y escritura por API", "Solo lectura, desde BrewDat"], flag: true },
+  { at: cue(ID, "el trabajo manual"), label: "Trabajo manual que queda", cells: ["Validar la IA; Procurement registra en Ariba", "Capturar y validar cada ficha", "Capturar y validar; Procurement registra en Ariba"] },
   { at: cue(ID, "El Completo tarda"), label: "Riesgo principal", cells: ["Más tiempo, costo y dependencias", "La API puede no existir o no escribir", "Más pasos manuales y puntos de error"] },
   { at: cue(ID, "En pasos automáticos"), label: "Pasos automáticos (hoy: 12 %)", cells: ["62|58 de 93", "65|60 de 93", "60|56 de 93"] },
 ];

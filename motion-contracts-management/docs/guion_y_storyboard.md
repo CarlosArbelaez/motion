@@ -1,7 +1,7 @@
 # Contract Management Tech — Guion y storyboard (To-Be v5.1)
 
 **Pieza:** motion graphic ejecutivo · 1920 × 1080 · 30 fps · español (voz de Colombia) con subtítulos.
-**Duración total: 6:18 (11359 frames a 30 fps)**
+**Duración total: 6:32 (11772 frames a 30 fps)**
 **Audiencia:** negocio, para el Vo.Bo. de la propuesta y la elección del escenario.
 **Estado de la iniciativa que comunica:** propuesta To-Be v5.1 para aprobación (no es un piloto ni una solución operativa).
 
@@ -15,13 +15,14 @@ en tiempo, costo y trabajo manual, y pide a negocio su Vo.Bo. y la elección del
 ## Decisiones editoriales acordadas
 
 - Los **tres escenarios se presentan por igual**; decide negocio.
-- Se **muestran los costos** y los tiempos. No se menciona la validación con el Tech Lead (es información interna del equipo; negocio la da por hecha). Los costos cubren **solo el trabajo del equipo**: no incluyen los costos de consultas en BrewDat.
+- Se **muestran los costos** y los tiempos. No se menciona la validación con el Tech Lead (es información interna del equipo; negocio la da por hecha). Los costos cubren **solo el trabajo del equipo**: no incluyen costos de infraestructura (consultas en BrewDat, API de Ariba, nube, licencias, modelos de IA).
 - La duración no es restricción: prima que la información esté completa.
 - El cierre pide **Vo.Bo. al proceso y a las estimaciones** y **elegir el escenario**; después, tres definiciones.
 - Se **nombran las herramientas** del Lite (sin logotipos).
 - Lite A depende de que SAP Ariba tenga una API que lea y escriba; si no, queda Lite B. **HighQ** va como definición pendiente.
 - Nombre de la plataforma del Completo: **«BrewContracts», propuesto y marcado «por validar»**. Solo aparece en pantalla
   (constante `PLATFORM_NAME` en `src/scenes/S09.tsx`); la voz dice «la plataforma», así el nombre se cambia sin regrabar.
+- **SAP Ariba:** la solución solo lee Ariba, desde BrewDat; Procurement sigue registrando en Ariba, como hoy. Solo se escribiría en Ariba si existe una API y lo permite (Lite A y, en ese caso, también el Completo).
 - Se dice **«respuesta»**, no «acuse». **PxQ** se dice tal cual.
 - Después del MVP se habla de **«olas»**, como en la propuesta.
 - Identidad: **sistema de diseño de AB InBev** (Avantt, Satoshi y sus roles de color).
@@ -83,9 +84,9 @@ en tiempo, costo y trabajo manual, y pide a negocio su Vo.Bo. y la elección del
 
 ### 8. Tres formas de construirlo
 
-**Locución:** El proceso es el mismo. Lo que cambia es cómo se construye, y hay tres formas. El escenario Completo: una plataforma propia, con inteligencia artificial, donde todo se consulta en una sola pantalla. Lite A: sin plataforma propia, con herramientas que la compañía ya tiene, y conectado a SAP Ariba por API. Y Lite B: las mismas herramientas, pero sin esa conexión. Los datos de Ariba se leen desde BrewDat, y Procurement escribe en Ariba a mano. Lite A solo es posible si SAP Ariba tiene una API que lea y escriba. Si no, queda Lite B.
+**Locución:** El proceso es el mismo. Lo que cambia es cómo se construye, y hay tres formas. El escenario Completo: una plataforma propia, con inteligencia artificial, donde todo se consulta en una sola pantalla. Lite A: sin plataforma propia, con herramientas que la compañía ya tiene, y conectado a SAP Ariba por API. Y Lite B: las mismas herramientas, pero sin esa conexión. Un punto clave: nuestra solución solo lee Ariba, desde BrewDat, y Procurement sigue registrando en Ariba, como hoy. Solo escribiríamos en Ariba si existe una API y lo permite. En ese caso, escribirían Lite A y también el Completo. Por eso, Lite A solo es posible si SAP Ariba tiene una API que lea y escriba. Si no, queda Lite B.
 
-**En pantalla:** Tres columnas: Completo, Lite A (con bandera de supuesto) y Lite B. Franja final: definición pendiente sobre la API de SAP Ariba.
+**En pantalla:** Tres columnas: Completo, Lite A (con bandera de supuesto) y Lite B, cada una con su relación con SAP Ariba. Franja «Nuestra solución solo lee Ariba, desde BrewDat; Procurement sigue registrando en Ariba, como hoy», que da paso a la definición pendiente sobre la API (si existe y lo permite, escriben Lite A y también el Completo; si no, queda Lite B).
 
 ### 9. Escenario Completo
 
@@ -113,9 +114,9 @@ en tiempo, costo y trabajo manual, y pide a negocio su Vo.Bo. y la elección del
 
 ### 13. Tiempos y costos
 
-**Locución:** Cuánto tarda, y cuánto cuesta. Los tres arrancan el siete de diciembre, con dos personas dedicadas. El Completo: producto mínimo viable en la semana dieciséis. Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio, por noventa y un mil trescientos ochenta y cinco dólares. Lite A: producto mínimo viable en la semana trece. Todo el alcance, en veintidós semanas, hacia el siete de mayo, por sesenta mil novecientos veintitrés dólares. Lite B: producto mínimo viable en la semana doce. Todo el alcance, en veinte semanas, hacia el veintitrés de abril, por cincuenta y cinco mil trescientos ochenta y cinco dólares. Estos costos son únicamente de nuestro trabajo: no contemplan los costos de consultas en BrewDat.
+**Locución:** Cuánto tarda, y cuánto cuesta. Los tres arrancan el siete de diciembre, con dos personas dedicadas. El Completo: producto mínimo viable en la semana dieciséis. Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio, por noventa y un mil trescientos ochenta y cinco dólares. Lite A: producto mínimo viable en la semana trece. Todo el alcance, en veintidós semanas, hacia el siete de mayo, por sesenta mil novecientos veintitrés dólares. Lite B: producto mínimo viable en la semana doce. Todo el alcance, en veinte semanas, hacia el veintitrés de abril, por cincuenta y cinco mil trescientos ochenta y cinco dólares. Estos costos son únicamente de nuestro trabajo: no incluyen costos de infraestructura, como las consultas en BrewDat, la API de Ariba, la nube o las licencias.
 
-**En pantalla:** Tres barras desde el 7-dic-2026 con MVP, contingencia y resto; semanas, fecha de cierre y costo total de cada escenario; costo y fecha del MVP. Rótulo: los costos solo cubren el trabajo del equipo y no incluyen los costos de consultas en BrewDat.
+**En pantalla:** Tres barras desde el 7-dic-2026 con MVP, contingencia y resto; semanas, fecha de cierre y costo total de cada escenario; costo y fecha del MVP. Rótulo: los costos solo cubren el trabajo del equipo y no incluyen costos de infraestructura (consultas en BrewDat, API de Ariba, nube, licencias, modelos de IA).
 
 ### 14. Metas
 

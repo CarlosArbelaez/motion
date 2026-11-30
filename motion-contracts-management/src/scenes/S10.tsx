@@ -55,11 +55,11 @@ export const S10: React.FC = () => {
             <span style={{ background: C.yellow, borderRadius: 8, padding: "4px 7px", display: "flex" }}>
               <Flag size={22} />
             </span>
-            <span style={{ color: C.text }}>Ariba se lee y se escribe por API.</span>
+            <span style={{ color: C.text }}>Lee y escribe en Ariba por API.</span>
           </div>
           <div style={{ borderTop: `2px solid ${C.line}`, marginTop: 16, paddingTop: 16, fontSize: 27, lineHeight: 1.24 }}>
             <b style={{ fontFamily: FONT.head, fontWeight: 600, fontSize: 32 }}>Lite B</b>
-            <span style={{ color: C.text }}> Ariba se lee desde BrewDat y Procurement escribe a mano.</span>
+            <span style={{ color: C.text }}> Solo lee Ariba, desde BrewDat; Procurement sigue registrando en Ariba, como hoy.</span>
           </div>
         </Card>
       </Rise>

@@ -69,7 +69,7 @@ export const S13: React.FC = () => {
       id={ID}
       chapter={4}
       title="Cuánto tarda y cuánto cuesta cada escenario"
-      foot="USD 6.000 por persona al mes · el costo del MVP no incluye contingencia · tampoco incluyen API de Ariba, nube, licencias, modelos de IA, impuestos ni soporte"
+      foot="Infraestructura no incluida: consultas en BrewDat, API de Ariba, nube, licencias, modelos de IA · ni impuestos ni soporte · USD 6.000/persona/mes · MVP sin contingencia"
     >
       <svg style={{ position: "absolute", left: 0, top: 0, opacity: prog(t, startAt, 0.5) }} width={1920} height={1080}>
         {MONTHS.map(([m, w]) => (
@@ -140,7 +140,7 @@ export const S13: React.FC = () => {
       <div style={{ position: "absolute", left: X0, top: 806, display: "flex", gap: 14 }}>
         <Rise at={cue(ID, "Estos costos") - 0.1} y={12}>
           <Pill size={24} bg={C.ink} color={C.white}>
-            Solo nuestro trabajo · no incluyen los costos de consultas en BrewDat
+            Solo nuestro trabajo · no incluye costos de infraestructura
           </Pill>
         </Rise>
       </div>

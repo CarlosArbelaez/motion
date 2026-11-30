@@ -22,13 +22,15 @@ ningún escenario y el video tampoco.
 | 7 | Modelo de tres dueños | Propuesta por aprobar |
 | 8–10 | Completo: plataforma propia con IA · Lite: Power Apps, Power Automate, Teams, Power BI, BrewDat y Genie o Insights Copilot | Alcance propuesto (por construir) |
 | 8, 10 | Lite A requiere una API de SAP Ariba que lea y escriba | **Supuesto por confirmar** (definición pendiente) |
+| 8, 10, 11 | La solución solo lee Ariba (desde BrewDat); Procurement registra en Ariba como hoy; el Completo se estimó sin API | Diseño de la propuesta (PRE §5: escritura manual en Completo y Lite B, por API en Lite A) |
+| 8 | Si la API existe y lo permite, el Completo también escribiría en Ariba | Aclaración del responsable de la iniciativa (no está en la v5.1) |
 | 10 | El Lite no requiere licencias adicionales | **Supuesto por confirmar** |
 | 11 | Pasos automáticos: hoy 4 de 34 (12 %); Completo 58 de 93 (62 %); Lite A 60 de 93 (65 %); Lite B 56 de 93 (60 %) | Característica del diseño, no resultado medido |
 | 12 | MVP igual en los tres; 3 olas más en el Completo y 2 en el Lite; fuera de la cotización: PxQ–A360, aprobar la DAG en la solución, HighQ y herramienta de firma | Alcance propuesto |
 | 13 | Inicio 7-dic-2026 con 2 personas dedicadas | **Condición**: sujeta al Vo.Bo. |
 | 13 | Completo: 33 semanas, 23-jul-2027, USD 91.385; MVP semana 16, 26-mar-2027, USD 44.308 | **Estimación** validada con el Tech Lead |
 | 13 | Lite A: 22 semanas, 7-may-2027, USD 60.923; MVP semana 13, 5-mar-2027, USD 36.000 · Lite B: 20 semanas, 23-abr-2027, USD 55.385; MVP semana 12, 26-feb-2027, USD 33.231 | **Estimación** validada con el Tech Lead |
-| 13 | USD 6.000 por persona al mes; el costo no incluye consultas a BrewDat, API de Ariba, nube, licencias, modelos de IA, impuestos ni soporte; el del MVP no incluye contingencia | Supuestos de la estimación |
+| 13 | USD 6.000 por persona al mes; los costos son solo del trabajo del equipo: no incluyen infraestructura (consultas a BrewDat, API de Ariba, nube, licencias, modelos de IA), impuestos ni soporte; el del MVP no incluye contingencia | Supuestos de la estimación |
 | 14 | 3→1 · ~26→1 · 2→0 · 100 % con PDF en Ariba · 0 vencidos sin decisión · 1 histórico | **Metas** |
 | 14 | No se prometen ahorros: no hay línea base | Declaración de las fuentes |
 | 15 | Vo.Bo. al proceso y a las estimaciones; elegir escenario; SAP Ariba y HighQ; datos en BrewDat; reglas de negocio | Decisiones solicitadas |

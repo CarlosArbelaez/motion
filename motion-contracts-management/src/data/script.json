@@ -44,7 +44,7 @@
     {
       "id": "s08",
       "title": "Tres formas de construirlo",
-      "vo": "El proceso es el mismo. Lo que cambia es cómo se construye, y hay tres formas. El escenario Completo: una plataforma propia, con inteligencia artificial, donde todo se consulta en una sola pantalla. Lite A: sin plataforma propia, con herramientas que la compañía ya tiene, y conectado a SAP Ariba por API. Y Lite B: las mismas herramientas, pero sin esa conexión. Los datos de Ariba se leen desde BrewDat, y Procurement escribe en Ariba a mano. Lite A solo es posible si SAP Ariba tiene una API que lea y escriba. Si no, queda Lite B."
+      "vo": "El proceso es el mismo. Lo que cambia es cómo se construye, y hay tres formas. El escenario Completo: una plataforma propia, con inteligencia artificial, donde todo se consulta en una sola pantalla. Lite A: sin plataforma propia, con herramientas que la compañía ya tiene, y conectado a SAP Ariba por API. Y Lite B: las mismas herramientas, pero sin esa conexión. Un punto clave: nuestra solución solo lee Ariba, desde BrewDat, y Procurement sigue registrando en Ariba, como hoy. Solo escribiríamos en Ariba si existe una API y lo permite. En ese caso, escribirían Lite A y también el Completo. Por eso, Lite A solo es posible si SAP Ariba tiene una API que lea y escriba. Si no, queda Lite B."
     },
     {
       "id": "s09",
@@ -69,7 +69,7 @@
     {
       "id": "s13",
       "title": "Tiempos y costos",
-      "vo": "Cuánto tarda, y cuánto cuesta. Los tres arrancan el siete de diciembre, con dos personas dedicadas. El Completo: producto mínimo viable en la semana dieciséis. Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio, por noventa y un mil trescientos ochenta y cinco dólares. Lite A: producto mínimo viable en la semana trece. Todo el alcance, en veintidós semanas, hacia el siete de mayo, por sesenta mil novecientos veintitrés dólares. Lite B: producto mínimo viable en la semana doce. Todo el alcance, en veinte semanas, hacia el veintitrés de abril, por cincuenta y cinco mil trescientos ochenta y cinco dólares. Estos costos son únicamente de nuestro trabajo: no contemplan los costos de consultas en BrewDat."
+      "vo": "Cuánto tarda, y cuánto cuesta. Los tres arrancan el siete de diciembre, con dos personas dedicadas. El Completo: producto mínimo viable en la semana dieciséis. Todo el alcance, en treinta y tres semanas, hacia el veintitrés de julio, por noventa y un mil trescientos ochenta y cinco dólares. Lite A: producto mínimo viable en la semana trece. Todo el alcance, en veintidós semanas, hacia el siete de mayo, por sesenta mil novecientos veintitrés dólares. Lite B: producto mínimo viable en la semana doce. Todo el alcance, en veinte semanas, hacia el veintitrés de abril, por cincuenta y cinco mil trescientos ochenta y cinco dólares. Estos costos son únicamente de nuestro trabajo: no incluyen costos de infraestructura, como las consultas en BrewDat, la API de Ariba, la nube o las licencias."
     },
     {
       "id": "s14",
