@@ -479,50 +479,46 @@ Los ahorros en horas y en dinero se medirán desde el arranque,
 porque hoy no existe una línea base.
 
 121
-00:05:58,820 --> 00:06:00,620
-Para arrancar el siete de diciembre,
+00:05:58,820 --> 00:06:02,980
+Para avanzar con el desarrollo, necesitamos dos decisiones de negocio.
 
 122
-00:06:00,620 --> 00:06:03,140
-necesitamos dos decisiones de negocio.
-
-123
-00:06:03,140 --> 00:06:06,580
+00:06:02,980 --> 00:06:06,580
 Primera: su visto bueno al proceso y a las estimaciones.
 
-124
+123
 00:06:06,580 --> 00:06:08,660
 Segunda: elegir el escenario.
 
-125
-00:06:08,660 --> 00:06:10,100
+124
+00:06:08,660 --> 00:06:10,340
 Completo, o Lite.
 
-126
-00:06:10,100 --> 00:06:12,660
+125
+00:06:10,340 --> 00:06:12,820
 Y para sostenerlas, tres definiciones.
 
-127
-00:06:12,660 --> 00:06:17,220
+126
+00:06:12,820 --> 00:06:17,540
 Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos.
 
-128
-00:06:17,220 --> 00:06:18,660
+127
+00:06:17,540 --> 00:06:18,980
 Los datos en BrewDat:
 
-129
-00:06:18,660 --> 00:06:22,287
+128
+00:06:18,980 --> 00:06:22,660
 las tablas de Ariba, el PxQ y los contratos originales.
 
-130
-00:06:22,287 --> 00:06:24,260
+129
+00:06:22,660 --> 00:06:24,820
 Y las reglas de negocio pendientes.
 
-131
-00:06:24,260 --> 00:06:26,060
-Ustedes eligen el escenario.
+130
+00:06:24,820 --> 00:06:26,980
+Con su visto bueno y el escenario elegido,
 
-132
-00:06:26,060 --> 00:06:29,320
-Nosotros arrancamos el siete de diciembre.
+131
+00:06:26,980 --> 00:06:29,160
+avanzamos con el desarrollo.
 

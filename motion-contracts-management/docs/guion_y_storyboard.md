@@ -22,6 +22,7 @@ en tiempo, costo y trabajo manual, y pide a negocio su Vo.Bo. y la elección del
 - Lite A depende de que SAP Ariba tenga una API que lea y escriba; si no, queda Lite B. **HighQ** va como definición pendiente.
 - Nombre de la plataforma del Completo: **«BrewContracts», propuesto y marcado «por validar»**. Solo aparece en pantalla
   (constante `PLATFORM_NAME` en `src/scenes/S09.tsx`); la voz dice «la plataforma», así el nombre se cambia sin regrabar.
+- **Cierre sin fecha:** el cierre no compromete el 7 de diciembre; la fecha solo aparece en tiempos y costos, como base del plan.
 - **SAP Ariba:** la solución solo lee Ariba, desde BrewDat; Procurement sigue registrando en Ariba, como hoy. Solo se escribiría en Ariba si existe una API y lo permite (Lite A y, en ese caso, también el Completo).
 - Se dice **«respuesta»**, no «acuse». **PxQ** se dice tal cual.
 - Después del MVP se habla de **«olas»**, como en la propuesta.
@@ -126,8 +127,8 @@ en tiempo, costo y trabajo manual, y pide a negocio su Vo.Bo. y la elección del
 
 ### 15. Lo que necesitamos de negocio
 
-**Locución:** Para arrancar el siete de diciembre, necesitamos dos decisiones de negocio. Primera: su visto bueno al proceso y a las estimaciones. Segunda: elegir el escenario. Completo, o Lite. Y para sostenerlas, tres definiciones. Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos. Los datos en BrewDat: las tablas de Ariba, el PxQ y los contratos originales. Y las reglas de negocio pendientes. Ustedes eligen el escenario. Nosotros arrancamos el siete de diciembre.
+**Locución:** Para avanzar con el desarrollo, necesitamos dos decisiones de negocio. Primera: su visto bueno al proceso y a las estimaciones. Segunda: elegir el escenario. Completo, o Lite. Y para sostenerlas, tres definiciones. Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos. Los datos en BrewDat: las tablas de Ariba, el PxQ y los contratos originales. Y las reglas de negocio pendientes. Con su visto bueno y el escenario elegido, avanzamos con el desarrollo.
 
-**En pantalla:** Cierre amarillo: dos decisiones (Vo.Bo. al proceso y a las estimaciones; elegir el escenario) y tres definiciones (SAP Ariba y HighQ, datos en BrewDat, reglas de negocio).
+**En pantalla:** Cierre amarillo «Dos decisiones de negocio para avanzar»: Vo.Bo. al proceso y a las estimaciones, y elegir el escenario; tres definiciones (SAP Ariba y HighQ, datos en BrewDat, reglas de negocio). Frase final: «Con su Vo.Bo. y el escenario elegido, avanzamos con el desarrollo».
 
 Tiempos exactos por escena: `docs/tiempos.md`. Subtítulos: `docs/subtitulos.srt`.

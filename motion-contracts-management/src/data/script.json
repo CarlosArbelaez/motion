@@ -79,7 +79,7 @@
     {
       "id": "s15",
       "title": "Lo que necesitamos de negocio",
-      "vo": "Para arrancar el siete de diciembre, necesitamos dos decisiones de negocio. Primera: su visto bueno al proceso y a las estimaciones. Segunda: elegir el escenario. Completo, o Lite. Y para sostenerlas, tres definiciones. Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos. Los datos en BrewDat: las tablas de Ariba, el PxQ y los contratos originales. Y las reglas de negocio pendientes. Ustedes eligen el escenario. Nosotros arrancamos el siete de diciembre."
+      "vo": "Para avanzar con el desarrollo, necesitamos dos decisiones de negocio. Primera: su visto bueno al proceso y a las estimaciones. Segunda: elegir el escenario. Completo, o Lite. Y para sostenerlas, tres definiciones. Confirmar si SAP Ariba tiene una API, y si HighQ guarda contratos. Los datos en BrewDat: las tablas de Ariba, el PxQ y los contratos originales. Y las reglas de negocio pendientes. Con su visto bueno y el escenario elegido, avanzamos con el desarrollo."
     }
   ],
   "version": "To-Be v5.1"

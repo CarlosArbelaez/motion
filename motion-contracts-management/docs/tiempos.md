@@ -1,6 +1,6 @@
 # Tiempos por escena
 
-Duración total: 6:32 (11772 frames a 30 fps)
+Duración total: 6:32 (11767 frames a 30 fps)
 
 | Escena | Título | Inicio | Fin | Duración |
 |---|---|---|---|---|
@@ -18,4 +18,4 @@ Duración total: 6:32 (11772 frames a 30 fps)
 | 12 | MVP y olas siguientes | 4:08 | 4:40 | 32.5 s |
 | 13 | Tiempos y costos | 4:40 | 5:28 | 47.9 s |
 | 14 | Metas | 5:28 | 5:58 | 29.8 s |
-| 15 | Lo que necesitamos de negocio | 5:58 | 6:32 | 33.9 s |
+| 15 | Lo que necesitamos de negocio | 5:58 | 6:32 | 33.7 s |

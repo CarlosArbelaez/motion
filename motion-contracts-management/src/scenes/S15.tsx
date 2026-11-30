@@ -22,7 +22,7 @@ export const S15: React.FC = () => {
   const t = useSec();
   const total = sceneSeconds(ID);
   const fade = Math.min(prog(t, 0, 0.45), 1 - prog(t, total - 0.5, 0.5));
-  const go = cue(ID, "Ustedes eligen");
+  const go = cue(ID, "Con su visto bueno");
   const ring = prog(t, go, 1.2);
   return (
     <AbsoluteFill style={{ background: C.yellow, fontFamily: FONT.body, color: C.ink }}>
@@ -31,7 +31,7 @@ export const S15: React.FC = () => {
           Contract Management Tech · Vo.Bo. del negocio
         </Rise>
         <Rise exit={false} at={0.2} y={24} style={{ position: "absolute", left: MX, top: 98, width: 1700 }}>
-          <div style={{ fontFamily: FONT.head, fontWeight: 700, fontSize: 78, letterSpacing: -2.5, lineHeight: 1.06 }}>Dos decisiones de negocio para arrancar</div>
+          <div style={{ fontFamily: FONT.head, fontWeight: 700, fontSize: 78, letterSpacing: -2.5, lineHeight: 1.06 }}>Dos decisiones de negocio para avanzar</div>
         </Rise>
         {KEY.map((k, i) => (
           <Rise exit={false} key={k.h} at={k.at - 0.15} y={30} style={{ position: "absolute", left: MX + i * 865, top: 216 }}>
@@ -60,11 +60,11 @@ export const S15: React.FC = () => {
             <path d="M48 6 H102 A42 42 0 0 1 102 90 H48 A42 42 0 0 1 48 6 Z" fill="none" stroke={C.ink} strokeWidth={8} pathLength={1} strokeDasharray={`${ring} 1`} strokeLinecap="round" />
             <path d="M54 49 L68 63 L96 33" fill="none" stroke={C.ink} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" opacity={prog(t, go + 1.1, 0.3)} />
           </svg>
-          <div style={{ fontFamily: FONT.head, fontWeight: 700, fontSize: 54, letterSpacing: -1.4, lineHeight: 1.05 }}>
-            <DrawUnderline color={C.ink} thickness={7} delay={go + 0.9} duration={0.6}>
-              Ustedes eligen
-            </DrawUnderline>{" "}
-            el escenario; arrancamos el 7 de diciembre
+          <div style={{ fontFamily: FONT.head, fontWeight: 700, fontSize: 54, letterSpacing: -1.4, lineHeight: 1.08 }}>
+            Con su Vo.Bo. y el escenario elegido,{" "}
+            <DrawUnderline color={C.ink} thickness={7} delay={go + 1.6} duration={0.6}>
+              avanzamos con el desarrollo
+            </DrawUnderline>
           </div>
         </Rise>
       </AbsoluteFill>
