@@ -1,0 +1,128 @@
+[
+  {
+    "text": "Captions",
+    "startMs": 200,
+    "endMs": 460,
+    "timestampMs": 330,
+    "confidence": 1
+  },
+  {
+    "text": " are",
+    "startMs": 480,
+    "endMs": 680,
+    "timestampMs": 580,
+    "confidence": 1
+  },
+  {
+    "text": " generated",
+    "startMs": 700,
+    "endMs": 960,
+    "timestampMs": 830,
+    "confidence": 1
+  },
+  {
+    "text": " as",
+    "startMs": 980,
+    "endMs": 1180,
+    "timestampMs": 1080,
+    "confidence": 1
+  },
+  {
+    "text": " data",
+    "startMs": 1200,
+    "endMs": 1400,
+    "timestampMs": 1300,
+    "confidence": 1
+  },
+  {
+    "text": " and",
+    "startMs": 1420,
+    "endMs": 1620,
+    "timestampMs": 1520,
+    "confidence": 1
+  },
+  {
+    "text": " timed",
+    "startMs": 1640,
+    "endMs": 1900,
+    "timestampMs": 1770,
+    "confidence": 1
+  },
+  {
+    "text": " word",
+    "startMs": 1920,
+    "endMs": 2120,
+    "timestampMs": 2020,
+    "confidence": 1
+  },
+  {
+    "text": " by",
+    "startMs": 2140,
+    "endMs": 2340,
+    "timestampMs": 2240,
+    "confidence": 1
+  },
+  {
+    "text": " word",
+    "startMs": 2360,
+    "endMs": 2560,
+    "timestampMs": 2460,
+    "confidence": 1
+  },
+  {
+    "text": " so",
+    "startMs": 2580,
+    "endMs": 2780,
+    "timestampMs": 2680,
+    "confidence": 1
+  },
+  {
+    "text": " every",
+    "startMs": 2800,
+    "endMs": 3060,
+    "timestampMs": 2930,
+    "confidence": 1
+  },
+  {
+    "text": " line",
+    "startMs": 3080,
+    "endMs": 3280,
+    "timestampMs": 3180,
+    "confidence": 1
+  },
+  {
+    "text": " lands",
+    "startMs": 3300,
+    "endMs": 3560,
+    "timestampMs": 3430,
+    "confidence": 1
+  },
+  {
+    "text": " exactly",
+    "startMs": 3580,
+    "endMs": 3840,
+    "timestampMs": 3710,
+    "confidence": 1
+  },
+  {
+    "text": " on",
+    "startMs": 3860,
+    "endMs": 4060,
+    "timestampMs": 3960,
+    "confidence": 1
+  },
+  {
+    "text": " the",
+    "startMs": 4080,
+    "endMs": 4280,
+    "timestampMs": 4180,
+    "confidence": 1
+  },
+  {
+    "text": " beat",
+    "startMs": 4300,
+    "endMs": 4500,
+    "timestampMs": 4400,
+    "confidence": 1
+  }
+]
