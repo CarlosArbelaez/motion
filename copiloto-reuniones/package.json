@@ -16,7 +16,6 @@
     "productName": "Copiloto de Reuniones",
     "files": [
       "src/**/*",
-      "node_modules/**/*",
       "package.json"
     ],
     "win": {
