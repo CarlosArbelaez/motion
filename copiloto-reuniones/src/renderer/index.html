@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; media-src 'self' blob:" />
+  <title>Copiloto de Reuniones</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Copiloto de Reuniones</h1>
+        <p class="sub">Tú decides qué se dice. La app lo dice en inglés.</p>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="pill-oido" title="Escucha de la reunión"><i></i>Oído: apagado</span>
+      <span class="pill" id="pill-voz" title="Salida de voz"><i></i>Voz: sin revisar</span>
+      <span class="pill" id="pill-cara" title="Avatar"><i></i>Cara: apagada</span>
+      <span class="cost" id="cost" title="Costo aproximado de esta sesión">Sesión: US$0.00</span>
+      <button class="ghost" id="btn-settings">Configuración</button>
+    </div>
+  </header>
+
+  <div id="setup-banner" class="banner hidden">
+    <strong>Falta configurar algo.</strong> <span id="setup-banner-text"></span>
+    <button class="link" id="setup-banner-open">Abrir configuración</button>
+  </div>
+
+  <main class="layout">
+    <section class="panel captions">
+      <div class="panel-head">
+        <h2>Lo que dicen en la reunión</h2>
+        <div class="level" title="Nivel del audio de la reunión"><span id="level-bar"></span></div>
+      </div>
+      <ol id="lines" class="lines" aria-live="polite"></ol>
+      <div id="partial" class="partial"></div>
+      <div id="empty-captions" class="empty">
+        <p>Aquí verás en español lo que dicen en inglés.</p>
+        <p>Pulsa <b>Empezar a escuchar</b> cuando estés en la reunión, o <b>Probar demo</b> para ver cómo funciona sin gastar nada.</p>
+      </div>
+    </section>
+
+    <section class="side">
+      <div class="panel suggestions">
+        <div class="panel-head">
+          <h2>Respuestas sugeridas</h2>
+          <button class="ghost small" id="btn-suggest">Sugerir ahora</button>
+        </div>
+        <p id="sugg-summary" class="summary muted">Cuando te pregunten algo, aquí aparecen 2 o 3 opciones.</p>
+        <div id="sugg-list" class="sugg-list"></div>
+      </div>
+
+      <div class="panel say">
+        <div class="panel-head"><h2>Lo digo yo</h2></div>
+        <label for="say-es" class="sr">Escribe en español lo que quieres decir</label>
+        <textarea id="say-es" rows="3" placeholder="Escribe en español lo que quieres decir…"></textarea>
+        <div class="row">
+          <button id="btn-translate">Traducir</button>
+          <label class="check"><input type="checkbox" id="say-direct" /> Decirlo apenas se traduzca</label>
+        </div>
+        <div id="say-preview" class="preview hidden">
+          <label for="say-en" class="muted small-label">Se dirá así (puedes corregirlo):</label>
+          <textarea id="say-en" rows="2"></textarea>
+          <div id="say-warning" class="warning hidden"></div>
+          <div class="row">
+            <button class="primary" id="btn-say">Decir en inglés</button>
+            <button class="ghost" id="btn-say-cancel">Cancelar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quick">
+        <div class="panel-head"><h2>Frases rápidas</h2></div>
+        <div class="quick-grid">
+          <button data-en="" id="btn-disclose" class="quick-btn">Avisar que uso IA</button>
+          <button class="quick-btn" data-es="¿Podría repetir, por favor?" data-en="Sorry, could you repeat that, please?">¿Puede repetir?</button>
+          <button class="quick-btn" data-es="Dame un momento, por favor." data-en="Give me just a moment, please.">Dame un momento</button>
+          <button class="quick-btn" data-es="Déjame revisarlo y te respondo." data-en="Let me look into that and get back to you.">Lo reviso y respondo</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottombar">
+    <button class="primary big" id="btn-listen">Empezar a escuchar</button>
+    <button class="ghost" id="btn-demo">Probar demo</button>
+    <button class="danger hidden" id="btn-stop-voice">Detener voz</button>
+    <div class="spacer"></div>
+    <label class="switch" title="Solo responde solo en los temas que autorizaste. Nunca fechas, dinero ni decisiones.">
+      <input type="checkbox" id="auto-mode" />
+      <span>Modo automático <small>(solo temas autorizados)</small></span>
+    </label>
+    <button class="ghost" id="btn-avatar">Encender avatar</button>
+  </footer>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <!-- Confirmacion cuando algo toca fechas, dinero o decisiones -->
+  <div id="confirm" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-box small-box">
+      <h3 id="confirm-title">¿Seguro que quieres decir esto?</h3>
+      <p id="confirm-text"></p>
+      <blockquote id="confirm-quote"></blockquote>
+      <div class="row end">
+        <button class="ghost" id="confirm-no">No, mejor no</button>
+        <button class="primary" id="confirm-yes">Sí, decirlo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Configuracion -->
+  <div id="settings" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="settings-title">Configuración</h3>
+        <button class="ghost" id="settings-close">Cerrar</button>
+      </div>
+      <form id="settings-form" class="settings-grid">
+        <fieldset>
+          <legend>1. Claves de los servicios</legend>
+          <p class="muted">Se guardan cifradas solo en este computador. Deja el campo vacío para no cambiarla.</p>
+          <label>Clave de Claude (Anthropic)
+            <input type="password" name="anthropicApiKey" autocomplete="off" />
+          </label>
+          <a href="#" data-url="https://platform.claude.com/docs/es/get-api-key" class="ext">Conseguir clave de Claude</a>
+          <label>Clave de ElevenLabs (voz y oído)
+            <input type="password" name="elevenLabsApiKey" autocomplete="off" />
+          </label>
+          <a href="#" data-url="https://elevenlabs.io/app/settings/api-keys" class="ext">Conseguir clave de ElevenLabs</a>
+          <label>Clave de LiveAvatar (avatar, opcional)
+            <input type="password" name="liveAvatarApiKey" autocomplete="off" />
+          </label>
+          <a href="#" data-url="https://docs.liveavatar.com/docs/faq/api-key" class="ext">Conseguir clave de LiveAvatar</a>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Sonido</legend>
+          <label>¿Qué escucha la app?
+            <select name="captureSource" id="capture-source"></select>
+          </label>
+          <label>¿Por dónde sale tu voz en inglés?
+            <select name="outputDeviceLabel" id="output-device"></select>
+          </label>
+          <p class="muted">Elige <b>CABLE Input (VB-Audio Virtual Cable)</b>. En Teams/Meet/Zoom pon como micrófono <b>CABLE Output</b>.</p>
+          <label class="check"><input type="checkbox" name="monitorOnSpeakers" /> Escucharme también en mis audífonos</label>
+          <label>Voz (ID de ElevenLabs)
+            <input name="voiceId" />
+          </label>
+          <p class="muted">Por ahora: voz genérica masculina “Eric”. En la fase de voz se cambia por tu voz clonada.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Sobre mí y reglas</legend>
+          <label>Mi nombre (para saber cuándo me hablan)
+            <input name="myName" />
+          </label>
+          <label>Lo que Claude puede saber de mí (cargo, empresa, proyectos…)
+            <textarea name="profile" rows="4" placeholder="Ej.: Soy gerente de proyectos en … Trabajo en …"></textarea>
+          </label>
+          <label>Temas autorizados para el modo automático (uno por línea)
+            <textarea name="authorizedTopics" rows="4"></textarea>
+          </label>
+          <label>Frase para avisar que uso IA
+            <textarea name="disclosurePhrase" rows="2"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. Avatar (cara)</legend>
+          <label>ID del avatar
+            <input name="avatarId" />
+          </label>
+          <p class="muted">Por ahora: avatar genérico masculino “Wayne”.</p>
+          <label class="check"><input type="checkbox" name="avatarSandbox" /> Modo prueba gratis (sesiones de ~1 minuto, solo Wayne)</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>5. Claude</legend>
+          <label>Modelo
+            <select name="claudeModel">
+              <option value="claude-opus-5-5">Claude Opus 5.5 (el más capaz)</option>
+              <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (más rápido y barato)</option>
+              <option value="claude-haiku-5-5">Claude Haiku 5.5 (el más rápido y barato)</option>
+            </select>
+          </label>
+          <label>Esfuerzo al sugerir
+            <select name="claudeEffort">
+              <option value="low">Bajo (más rápido)</option>
+              <option value="medium">Medio</option>
+              <option value="high">Alto (más lento)</option>
+            </select>
+          </label>
+        </fieldset>
+        <div class="row end full">
+          <button type="submit" class="primary">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

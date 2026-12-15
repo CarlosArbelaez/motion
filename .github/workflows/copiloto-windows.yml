@@ -1,0 +1,35 @@
+name: Copiloto - app para Windows
+
+on:
+  push:
+    paths:
+      - 'copiloto-reuniones/**'
+      - '.github/workflows/copiloto-windows.yml'
+  pull_request:
+    paths:
+      - 'copiloto-reuniones/**'
+      - '.github/workflows/copiloto-windows.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: copiloto-reuniones
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: copiloto-reuniones/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Crear el .exe portable
+        run: npx electron-builder --win portable --publish never
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CopilotoReuniones-Windows
+          path: copiloto-reuniones/dist/*.exe
+          retention-days: 30

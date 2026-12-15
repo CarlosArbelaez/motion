@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' wss: https:; media-src 'self' blob: mediastream:; img-src 'self' data:" />
+  <title>Avatar - Copiloto</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #00b140; overflow: hidden; font-family: "Segoe UI", system-ui, sans-serif; }
+    video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #msg { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; text-align: center; padding: 24px; font-size: 16px; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  </style>
+</head>
+<body>
+  <video id="video" autoplay playsinline muted></video>
+  <div id="msg">Esta es la ventana que OBS captura para la cámara virtual.<br />Enciende el avatar desde la ventana principal.</div>
+  <script src="../../node_modules/livekit-client/dist/livekit-client.umd.js"></script>
+  <script src="audio.js"></script>
+  <script src="avatar.js"></script>
+</body>
+</html>
