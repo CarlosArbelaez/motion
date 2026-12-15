@@ -1,0 +1,40 @@
+{
+  "name": "copiloto-reuniones",
+  "productName": "Copiloto de Reuniones",
+  "version": "0.1.0",
+  "description": "Copiloto para reuniones en ingles: subtitulos en espanol, respuestas sugeridas por Claude y voz/avatar en ingles.",
+  "main": "src/main/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "test": "node --test test/*.test.js",
+    "dist": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.tato.copiloto-reuniones",
+    "productName": "Copiloto de Reuniones",
+    "files": [
+      "src/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "CopilotoReuniones-${version}.exe"
+    }
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "livekit-client": "^2.26.3",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
